@@ -116,7 +116,7 @@ en: {
     tabCases: "Case studies",
     tabBrands: "Accounts",
     tabUgc: "UGC",
-    ugcBody: "Only videos where I'm the face: I write, shoot and edit them, for brands like Rexona, Experta Seguros, Barão, Instituto CAB and Bitso, for the accounts I run and for my own channel (@gevarola). Newest year first; inside each year, the most-watched lead.",
+    ugcBody: "Only videos where I'm the face: I write, shoot and edit them, for brands like Coca-Cola, Rexona, Experta Seguros, Barão, Instituto CAB and Bitso, for the accounts I run and for my own channel (@gevarola). Newest year first; inside each year, the most-watched lead.",
     filterAll: "All",
     filterLabel: "Filter by type",
     challengeLabel: "The challenge",
@@ -258,7 +258,7 @@ es: {
     tabCases: "Casos",
     tabBrands: "Cuentas",
     tabUgc: "UGC",
-    ugcBody: "Solo videos donde soy la cara: los escribo, los grabo y los edito, para marcas como Rexona, Experta Seguros, Barão, Instituto CAB y Bitso, para las cuentas que manejo y para mi canal (@gevarola). Del año más reciente para atrás; dentro de cada año, primero los más vistos.",
+    ugcBody: "Solo videos donde soy la cara: los escribo, los grabo y los edito, para marcas como Coca-Cola, Rexona, Experta Seguros, Barão, Instituto CAB y Bitso, para las cuentas que manejo y para mi canal (@gevarola). Del año más reciente para atrás; dentro de cada año, primero los más vistos.",
     filterAll: "Todas",
     filterLabel: "Filtrar por tipo",
     challengeLabel: "El desafío",
@@ -1281,6 +1281,33 @@ const CREATOR_ITEMS = [
     stats: [{ value: "+1.5K", en: "views", es: "views" }],
     en: "Coverage of the Sports Medicine Conference for staff, medical teams and players.",
     es: "Cobertura de la Jornada de Ciencias Médicas Aplicadas al Deporte."
+  },
+  {
+    image: "assets/images/creator-cab-eneba.jpg",
+    link: "https://www.instagram.com/reel/DgA0uiqSgqq/",
+    brand: "@institutocab",
+    type: { en: "Talking head", es: "Frente a cámara" },
+    stats: [{ value: "+5.8K", en: "views", es: "views" }],
+    en: "Selfie-style last call for referees to renew their ENEBA license for 2027.",
+    es: "Último llamado en modo selfie para que los árbitros renueven su licencia ENEBA 2027."
+  },
+  {
+    image: "assets/images/creator-cab-relatos.jpg",
+    link: "https://www.instagram.com/reel/DgFy8-YRz3P/",
+    brand: "@institutocab",
+    type: { en: "Course launch", es: "Lanzamiento de curso" },
+    stats: [{ value: "+2.7K", en: "views", es: "views" }],
+    en: "On-camera video launching the basketball play-by-play and commentary course.",
+    es: "Video frente a cámara para el curso de relatos y comentarios de básquet."
+  },
+  {
+    image: "assets/images/creator-cocacola-fernet.jpg",
+    link: "https://www.instagram.com/p/DgLNeWlhe8n/",
+    brand: "@cocacolafemsa_ar",
+    type: { en: "UGC", es: "UGC" },
+    stats: [{ value: "+7.2K", en: "views", es: "views" }],
+    en: "UGC for Coca-Cola FEMSA on National Fernet Day: whatever fernet you pick, it goes with Coke.",
+    es: "UGC para Coca-Cola FEMSA por el Día del Fernet: elijas el fernet que elijas, va con Coca."
   },
   {
     image: "assets/images/creator-tempo-cafe-5.jpg",
