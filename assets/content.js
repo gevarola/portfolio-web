@@ -43,7 +43,7 @@ en: {
     next: "Next",
     live: "Live",
     openCase: "Open case",
-    toolsLead: "AI takes the repetitive part: pulling Instagram data, sorting metrics, building reports. With Claude Code I built my own tools: monthly dashboards that update themselves for Tempo Café and Prato Autos, and a Rosario Central site with live data. I decide what to build and why; the AI writes the code.",
+    toolsLead: "AI takes the repetitive part: pulling Instagram data, sorting metrics, building reports. With Claude Code I built my own tools: monthly reporting dashboards for Tempo Café and Prato Autos, a daily marketing news radar that publishes itself, moderation and compliance assistants my team uses every day, and a Rosario Central site with live data. I decide what to build and why; the AI writes the code.",
     toolDashboard: "Reporting dashboard",
     toolSite: "Live website",
     stackTitle: "Platforms & tools",
@@ -80,16 +80,19 @@ en: {
     experienceHeading: "Experience",
     experience: [
       { role: "Digital Strategist", org: "Cuatro Coronas · Hybrid", period: "Oct 2026 to Present" },
-      { role: "Social Media Strategist & UGC Creator", org: "Freelance · Independent", period: "Mar 2026 to Present" },
+      { role: "Social Media Manager & Content Strategist", org: "Germán Social Media · Independent", period: "Mar 2026 to Present" },
       { role: "Social Media Manager", org: "Bitso · Remote", period: "Apr 2024 to Mar 2026" },
       { role: "Social Media Strategist", org: "Bitso · Remote", period: "Apr 2023 to Apr 2024" },
-      { role: "Social Media Analyst & Community Manager", org: "Bitso · Remote", period: "Oct 2021 to Apr 2023" },
-      { role: "Community & Social Media Manager", org: "Freelance · Independent", period: "Jan 2019 to Oct 2021" }
+      { role: "Social Media Analyst", org: "Bitso · Remote", period: "Jul 2022 to Apr 2023" },
+      { role: "Community Manager", org: "Bitso · Remote", period: "Oct 2021 to Jul 2022" },
+      { role: "Community Manager", org: "Germán Social Media · Independent", period: "Aug 2019 to Oct 2021" }
     ],
     educationHeading: "Education",
     education: [
+      { name: "Meta Ads: Social Media Advertising", org: "Luzzi Digital", year: "2026" },
       { name: "Leadership & Innovation Program", org: "UADE", year: "2024" },
       { name: "Blockchain & Crypto Certificate", org: "University of Michigan", year: "2021" },
+      { name: "Creative Community Manager", org: "Grow Escuela de Profesiones Digitales", year: "2020" },
       { name: "BA in Labor Relations", org: "Universidad de Buenos Aires", year: "2016" }
     ],
     languagesLabel: "Languages",
@@ -185,7 +188,7 @@ es: {
     next: "Siguiente",
     live: "En vivo",
     openCase: "Ver caso",
-    toolsLead: "La IA se queda con lo repetitivo: sacar datos de Instagram, ordenar métricas, armar reportes. Con Claude Code construí mis propias herramientas: dashboards mensuales que se actualizan solos para Tempo Café y Prato Autos, y una web de Rosario Central con datos en vivo. Yo decido qué hace falta y para qué; la IA escribe el código.",
+    toolsLead: "La IA se queda con lo repetitivo: sacar datos de Instagram, ordenar métricas, armar reportes. Con Claude Code construí mis propias herramientas: dashboards de reporting mensual para Tempo Café y Prato Autos, un radar diario de noticias de marketing que se publica solo, asistentes de moderación y compliance que mi equipo usa todos los días y una web de Rosario Central con datos en vivo. Yo decido qué hace falta y para qué; la IA escribe el código.",
     toolDashboard: "Dashboard de reporting",
     toolSite: "Sitio en vivo",
     stackTitle: "Plataformas y herramientas",
@@ -222,16 +225,19 @@ es: {
     experienceHeading: "Experiencia",
     experience: [
       { role: "Digital Strategist", org: "Cuatro Coronas · Híbrido", period: "Oct 2026 a Presente" },
-      { role: "Social Media Strategist & UGC Creator", org: "Freelance · Independiente", period: "Mar 2026 a Presente" },
+      { role: "Social Media Manager & Content Strategist", org: "Germán Social Media · Independiente", period: "Mar 2026 a Presente" },
       { role: "Social Media Manager", org: "Bitso · Remoto", period: "Abr 2024 a Mar 2026" },
       { role: "Social Media Strategist", org: "Bitso · Remoto", period: "Abr 2023 a Abr 2024" },
-      { role: "Social Media Analyst & Community Manager", org: "Bitso · Remoto", period: "Oct 2021 a Abr 2023" },
-      { role: "Community & Social Media Manager", org: "Freelance · Independiente", period: "Ene 2019 a Oct 2021" }
+      { role: "Social Media Analyst", org: "Bitso · Remoto", period: "Jul 2022 a Abr 2023" },
+      { role: "Community Manager", org: "Bitso · Remoto", period: "Oct 2021 a Jul 2022" },
+      { role: "Community Manager", org: "Germán Social Media · Independiente", period: "Ago 2019 a Oct 2021" }
     ],
     educationHeading: "Educación",
     education: [
+      { name: "Meta Ads: anuncios en redes sociales", org: "Luzzi Digital", year: "2026" },
       { name: "Programa de Liderazgo e Innovación", org: "UADE", year: "2024" },
       { name: "Certificado Blockchain & Cripto", org: "Universidad de Michigan", year: "2021" },
+      { name: "Creative Community Manager", org: "Grow Escuela de Profesiones Digitales", year: "2020" },
       { name: "Licenciatura en Relaciones del Trabajo", org: "Universidad de Buenos Aires", year: "2016" }
     ],
     languagesLabel: "Idiomas",
@@ -657,11 +663,12 @@ const OTHER_CLIENTS = [
     logo: "assets/images/logo-tempo-cafe-client.jpg",
     name: "Tempo Café",
     link: "https://www.instagram.com/tempocafe_/",
-    stage: { en: "Consolidating", es: "Consolidando" },
-    stats: [{ value: "+40", en: "pieces", es: "piezas" }, { value: "+70K", en: "views", es: "views" }],
+    stage: { en: "Past client", es: "Cuenta anterior" },
+    past: true,
+    stats: [{ value: "+150K", en: "organic views", es: "views orgánicas" }, { value: "+81%", en: "followers", es: "seguidores" }],
     description: {
-      en: "I run the Instagram strategy and content for Tempo Café: I script, shoot and edit the reels and posts, appear on camera in some of them, and manage the day-to-day community.",
-      es: "Llevo la estrategia y el contenido de Instagram de Tempo Café: escribo el guion, grabo y edito los reels y posts, apareciendo en cámara en algunos, además de gestionar el día a día de la comunidad."
+      en: "I led Tempo Café's digital strategy for five months: I scripted, shot and edited the reels and posts, appeared on camera in some of them, and managed the community, with no paid media.",
+      es: "Llevé la estrategia digital de Tempo Café durante cinco meses: escribí los guiones, grabé y edité los reels y posts, aparecí en cámara en algunos y gestioné la comunidad, sin pauta."
     },
     pendingSlots: 0
   },
